@@ -1,0 +1,4 @@
+bin/
+.buildozer/
+creature/__pycache__/
+ui_components/__pycache__/
